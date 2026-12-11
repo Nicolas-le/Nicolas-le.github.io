@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.summary | default: site.description | escape }}">
+<link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+{% if page.layout == 'paper' %}
+<meta name="citation_title" content="{{ page.title | escape }}">
+{% for a in page.authors %}<meta name="citation_author" content="{{ a | escape }}">
+{% endfor %}<meta name="citation_publication_date" content="{{ page.date | date: '%Y/%m/%d' }}">
+{% if page.pdf %}<meta name="citation_pdf_url" content="{{ page.url | append: page.pdf | absolute_url }}">{% endif %}
+{% if page.doi %}<meta name="citation_doi" content="{{ page.doi }}">{% endif %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":{{ page.title | jsonify }},"abstract":{{ page.summary | jsonify }},"datePublished":"{{ page.date | date: '%Y-%m-%d' }}","keywords":{{ page.keywords | jsonify }},"author":[{% for a in page.authors %}{"@type":"Person","name":{{ a | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],"url":{{ page.url | absolute_url | jsonify }}}</script>
+{% else %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":{{ site.title | jsonify }},"url":{{ site.url | jsonify }},"jobTitle":{{ site.author.position | jsonify }},"affiliation":{"@type":"CollegeOrUniversity","name":{{ site.author.university | jsonify }}},"knowsAbout":{{ site.topics | jsonify }},"sameAs":[{% for p in site.profiles %}{{ p[1] | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
+{% endif %}
+</head>
+<body><main>{{ content }}</main></body>
+</html>

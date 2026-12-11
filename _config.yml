@@ -1,3 +1,23 @@
-theme: jekyll-theme-minimal
-title: Homepage of Nicolas Ruth
-description: Bookmark this to keep an eye on my project updates!
+# Edit this file first. Replace every placeholder.
+title: "Your Name"
+url: "https://Nicolas-le.github.io"
+description: "Nicolas Ruth is a PhD candidate at Leipzig University researching computational film analysis on historical films."
+author:
+  position: "PhD candidate and research associate"
+  department: "Computational Humanities Group"
+  university: "Leipzig University"
+  email: "nicolas.ruth@informatik.uni-leipzig.de
+  advisor: "Prof. Dr. Manuel Burghardt"
+topics: ["computational film analysis", "National socialist propaganda films", "computer vision"]
+bio: >-
+  I study [specific question] using [methods]. My work asks [one plain sentence
+  that someone searching your subject would type].
+profiles:
+  Google Scholar: "https://scholar.google.com/citations?user=ID"
+  ORCID: "https://orcid.org/0000-0000-0000-0000"
+  GitHub: "https://github.com/USERNAME"
+teaching:
+  - { course: "Course title", role: "Teaching assistant", term: "Autumn 2026", about: "One line on what the course covers." }
+
+plugins: [jekyll-sitemap]
+exclude: [README.md]

@@ -1,0 +1,21 @@
+:root{--paper:#f8f8f4;--ink:#161616;--red:#f0482c;--blue:#2340a8;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font:300 1.1rem/1.65 Archivo,"Helvetica Neue",Arial,sans-serif}
+main{max-width:58rem;margin:auto;padding:3rem 1.5rem 6rem}
+.poster{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:min(80vh,46rem);padding:clamp(1.25rem,5vw,3rem);margin-bottom:4rem;background:#fff;box-shadow:0 1px 14px #0000001f}
+.ink{position:absolute;z-index:-1;mix-blend-mode:multiply}
+.disc{width:78%;aspect-ratio:1;border-radius:50%;background:var(--red);top:22%;right:-20%}
+.slab{width:24%;top:0;bottom:24%;left:56%;background:var(--blue)}
+h1{font-size:clamp(3.2rem,13vw,8.5rem);font-stretch:68%;font-weight:800;line-height:.86;max-width:8ch;overflow-wrap:break-word}
+.poster ul{list-style:none;padding:0;margin:auto 0 2rem;font-size:clamp(1.3rem,3.5vw,2rem);font-stretch:120%;font-weight:500;line-height:1.35}
+.poster p{border-top:6px solid var(--ink);padding-top:.75rem;font-weight:500}
+h1.paper{font-size:clamp(2rem,6vw,3.5rem);line-height:1.1;margin:3rem 0 1rem}
+h2{font-size:2.2rem;font-stretch:68%;font-weight:800;line-height:1}
+h3{font-size:1.2rem;font-weight:600;line-height:1.35}
+section{display:grid;grid-template-columns:1fr 2.5fr;gap:1.5rem;padding:2.5rem 0;border-top:1px solid var(--ink)}
+article,section p{margin-bottom:1rem;max-width:38rem}
+article h2,article p{margin-top:1rem}
+a{color:inherit;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:4px}
+a:hover{color:var(--blue)}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(max-width:40rem){section{grid-template-columns:1fr}}

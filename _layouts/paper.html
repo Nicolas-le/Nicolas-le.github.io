@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<p><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+<article>
+<h1 class="paper">{{ page.title }}</h1>
+<p>{{ page.authors | join: ", " }}<br>{{ page.venue }}, {{ page.date | date: "%Y" }}</p>
+<h2>Abstract</h2><p>{{ page.summary }}</p>
+{{ content }}
+<p>Keywords: {{ page.keywords | join: ", " }}</p>
+{% if page.pdf %}<p><a href="{{ page.pdf }}">Read the PDF</a></p>{% endif %}
+</article>

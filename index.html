@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<header class="poster">
+  <div class="ink disc" aria-hidden="true"></div>
+  <div class="ink slab" aria-hidden="true"></div>
+  <h1>{{ site.title }}</h1>
+  <ul>{% for t in site.topics %}<li>{{ t }}</li>{% endfor %}</ul>
+  <p>{{ site.author.position }}, {{ site.author.department }}<br>{{ site.author.university }}</p>
+</header>
+<section><h2>About</h2><div>
+  <p>{{ site.bio }}</p>
+  <p>Advised by {{ site.author.advisor }}. I work on {{ site.topics | join: ", " }}.</p>
+</div></section>
+<section><h2>Research</h2><div>
+  {% assign papers = site.pages | where: "layout", "paper" | sort: "date" | reverse %}
+  {% for p in papers %}<article><h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+  <p>{{ p.authors | join: ", " }}. {{ p.venue }}, {{ p.date | date: "%Y" }}.</p></article>{% endfor %}
+</div></section>
+<section><h2>Teaching</h2><div>
+  {% for t in site.teaching %}<article><h3>{{ t.course }}</h3><p>{{ t.role }}, {{ t.term }}. {{ t.about }}</p></article>{% endfor %}
+</div></section>
+<section><h2>Contact</h2><div>
+  <p><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+  {% for p in site.profiles %}<p><a href="{{ p[1] }}" rel="me">{{ p[0] }}</a></p>{% endfor %}
+</div></section>
