@@ -19,3 +19,17 @@ a{color:inherit;text-decoration-color:var(--red);text-decoration-thickness:2px;t
 a:hover{color:var(--blue)}
 a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 @media(max-width:40rem){section{grid-template-columns:1fr}}
+
+/* lighter poster */
+.poster{min-height:0;background:transparent;box-shadow:none;padding:2rem 14rem 2rem 0;margin-bottom:1rem}
+.disc{width:10rem;top:2rem;right:0;opacity:.85}
+.slab{width:2rem;height:13rem;top:0;bottom:auto;left:auto;right:8rem;opacity:.85}
+.poster ul{font-size:1.15rem;font-stretch:100%;font-weight:300;margin:2.5rem 0 1.5rem}
+.poster p{border-top-width:1px;font-weight:300}
+h2{font-size:1.5rem;font-weight:500}
+
+@media(max-width:40rem){
+  .poster{padding:10rem 0 1rem}
+  .disc{width:6.5rem;top:1rem}
+  .slab{width:1.25rem;height:8.5rem;right:5rem}
+}
