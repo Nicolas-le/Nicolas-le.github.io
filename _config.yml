@@ -7,7 +7,7 @@ author:
   university: "Leipzig University"
   email: "nicolas.ruth@informatik.uni-leipzig.de"
   advisor: "Prof. Dr. Manuel Burghardt"
-topics: ["computational film analysis", "National socialist propaganda films", "computer vision"]
+topics: ["Computational Film Analysis", "National Socialist Propaganda Films", "Computer Vision"]
 bio: >-
   Work in progress
 profiles:
@@ -15,7 +15,22 @@ profiles:
   ORCID: "https://orcid.org/0000-0002-1126-6280"
   GitHub: "https://github.com/Nicolas-le"
 teaching:
-  - { course: "Placeholder", role: "Teacher", term: "2026", about: "Place holder" }
+  - { course: "Computational Film Analysis Seminar (Master)", role: "Teacher", term: "WS 25/26 and WS 26/27", about: "Film theory and analysis, distant viewing, computer vision and audio analysis." }
+  - { course: "Introduction to Stochastics (Bachelor)", role: "Instructor for the practical sessions", term: "SS 25", about: "Applied statistics and statistical coding in python." }
+  - { course: "Research Seminar / How to Code Your Own DH Project: From Version Control to Machine Learning - Tips and Tricks (Bachelor)", role: "Teacher", term: "WS 24/25", about: "Introduction to python, data engineering, machine learning version control and code reviews." }
+  - { course: "Research Seminar (Bachelor)", role: "Teaching assistant", term: "WS 22/23 and WS 23/24", about: "Supporting students to implement machine learning methods." }
+theses:
+  - title: "Thesis on computational newsreel analysis."
+    level: "Master's thesis"
+    year: Work in progress
+  - title: "Computergestützte Analyse und Aufbereitung der Zulassungskarten deutscher Filmprüfstellen von 1920 bis 1945"
+    title_en: "Computer-Assisted Analysis and Processing of Approval Cards Issued by German Film Censorship Boards from 1920 to 1945"
+    level: "Bachelor's thesis"
+    year: 2026
+  - title: "Reactions auf Reality-TV: Eine computergestützte Analyse der Themenverhandlung in der Rezeption der „Junggesell*innen-Formate“"
+    title_en: "Reactions to Reality TV: A Computer-Assisted Analysis of Thematic Discourse in the Reception of “Bachelor/Bachelorette” Shows"
+    level: "Bachelor's thesis"
+    year: 2025
 
 plugins: [jekyll-sitemap]
 exclude: [README.md]
