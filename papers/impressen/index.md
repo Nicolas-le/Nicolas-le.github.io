@@ -1,5 +1,5 @@
 ---
-layout: Paper
+layout: paper
 title: "Man will ja auch irgendwie impressen”: Erfahrungsbericht einer Mockkonferenz als Prüfungsformat für ein Digital Humanities Forschungsseminar."
 authors: ["Piontkowitz, V.", "Ruth, N."]
 date: 2026

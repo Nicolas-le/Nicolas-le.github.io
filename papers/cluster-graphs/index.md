@@ -1,5 +1,5 @@
 ---
-layout: Paper
+layout: paper
 title: "From Clusters to Graphs – Toward a Scalable Viewing of News Videos"
 authors: ["Ruth, N.","Liebl, B.","Burghardt, M."]
 date: 2023

@@ -1,5 +1,5 @@
 ---
-layout: Paper
+layout: paper
 title: "Staging War in the Deutsche Wochenschau (1940–1945): A Computational Analysis of Cinematic Techniques and the Visual Representation of Soldiers"
 authors: ["Urban, M.", "Gilbert, E.","Ruth, N.","Niekler, A.","Burghardt, M."]
 date: 2027

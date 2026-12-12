@@ -1,5 +1,5 @@
 ---
-layout: Poster
+layout: paper
 title: "A Scalable View on the Visual Narrative: Exploring Relationships in News Videos"
 authors: ["Ruth, N.","Burghardt, M.","Liebl, B."]
 date: 2023

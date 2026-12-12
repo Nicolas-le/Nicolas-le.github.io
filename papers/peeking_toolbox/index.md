@@ -1,5 +1,5 @@
 ---
-layout: Paper
+layout: paper
 title: "Peeking Inside the DH Toolbox -- Detection and Classification of Software Tools in DH Publications."
 authors: ["Ruth, N.","Niekler, A.","Burghardt, M."]
 date: 2022

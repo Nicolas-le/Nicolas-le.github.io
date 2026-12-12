@@ -1,5 +1,5 @@
 ---
-layout: Paper
+layout: paper
 title: "Tool Studies 2.0 – Zum Potenzial von Transformern für die Erkennung und Klassifikation von Software-Tools in DH-Publikationen."
 authors: ["Burghardt, M.", "Ruth, N.", "Niekler, A."]
 date: 2023
