@@ -8,5 +8,6 @@ layout: default
 <h2>Abstract</h2><p>{{ page.summary }}</p>
 {{ content }}
 <p>Keywords: {{ page.keywords | join: ", " }}</p>
-{% if page.pdf %}<p><a href="{{ page.pdf }}">Read the PDF</a></p>{% endif %}
+{% if page.pdf %}<p><a href="{{ page.pdf }}">Read the paper (PDF)</a></p>{% endif %}
+{% if page.poster %}<p><a href="{{ page.poster }}">View the poster (PDF)</a>{% if page.poster_event %}, presented at {{ page.poster_event }}{% endif %}</p>{% endif %}
 </article>

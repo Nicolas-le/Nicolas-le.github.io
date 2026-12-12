@@ -31,6 +31,13 @@ theses:
     title_en: "Reactions to Reality TV: A Computer-Assisted Analysis of Thematic Discourse in the Reception of “Bachelor/Bachelorette” Shows"
     level: "Bachelor's thesis"
     year: 2025
+presentations:
+  - { title: "Talk title", event: "Conference name", place: "City", year: 2026, type: "Talk" }
+  - { title: "Poster title", event: "Workshop name", place: "City", year: 2025, type: "Poster" }
+skills: ["Python", "Bash", "R", "Natural language processing", "Computer vision", "Data visualization", "Applied statistics", "ML operationalization", "Data engineering", "IT security and encyption"]
+training:
+  - { name: "Mental Health First Responder", provider: "MHFA Ersthelfer Zentralinstitut für Seelische Gesundheit Mannheim", year: 2025}
+  - { name: "29th Summer School in Social Sciences Methods 7-22 August 2025. Integrating AI into the Qualitative Workflow. ( Funded by a travel scholarship by the DfG SPP 2431)", provider: "Università della Svizzera italiana", year: 2025}
 
 plugins: [jekyll-sitemap]
 exclude: [README.md]

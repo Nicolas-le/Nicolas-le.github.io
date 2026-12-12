@@ -15,7 +15,7 @@ layout: default
 <section><h2>Research</h2><div>
   {% assign papers = site.pages | where: "layout", "paper" | sort: "date" | reverse %}
   {% for p in papers %}<article><h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
-  <p>{{ p.authors | join: ", " }}. {{ p.venue }}, {{ p.date | date: "%Y" }}.</p></article>{% endfor %}
+<p>{{ p.authors | join: ", " }}. {{ p.venue }}, {{ p.date | date: "%Y" }}.{% if p.poster %} Poster available.{% endif %}</p>
 </div></section>
 <section><h2>Teaching</h2><div>
   {% for t in site.teaching %}<article><h3>{{ t.course }}</h3><p>{{ t.role }}, {{ t.term }}. {{ t.about }}</p></article>{% endfor %}
@@ -25,6 +25,20 @@ layout: default
   <h3 {% if t.title_en %}lang="de"{% endif %}>{{ t.title }}</h3>
   {% if t.title_en %}<p>English translation: {{ t.title_en }}</p>{% endif %}    <p>{{ t.level }}, {{ t.year }}.</p>
   </article>{% endfor %}
+</div></section>
+<section><h2>Presentations</h2><div>
+  {% for p in site.presentations %}<article>
+    <h3>{{ p.title }}</h3>
+    <p>{{ p.type }}, {{ p.event }}, {{ p.place }}, {{ p.year }}.</p>
+  </article>{% endfor %}
+</div></section>
+
+<section><h2>Programming</h2><div>
+  <p>{{ site.skills | join: ", " }}</p>
+</div></section>
+
+<section><h2>Further training</h2><div>
+  {% for t in site.training %}<p>{{ t.name }}, {{ t.provider }}, {{ t.year }}</p>{% endfor %}
 </div></section>
 <section><h2>Contact</h2><div>
   <p><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
