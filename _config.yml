@@ -7,7 +7,7 @@ author:
   university: "Leipzig University"
   email: "nicolas.ruth@informatik.uni-leipzig.de"
   advisor: "Prof. Dr. Manuel Burghardt"
-topics: ["Computational Film Analysis", "National Socialist Propaganda Films", "Computer Vision"]
+topics: ["Computational Film Analysis", "Digital History", "Computer Vision"]
 bio: >-
   Work in progress
 profiles:
@@ -32,7 +32,7 @@ theses:
     level: "Bachelor's thesis"
     year: 2025
 presentations:
-  - { title: "Placeholder", event: "Conference name", place: "City", year: 2026, type: "Talk" }
+  - { title: "Placeholder", event: "Placeholder", place: "City", year: 2026, type: "Talk" }
 skills: ["Python", "Bash", "R", "Natural language processing", "Computer vision", "Data visualization", "Applied statistics", "ML operationalization", "Data engineering", "IT security and encyption"]
 training:
   - { name: "Mental Health First Responder", provider: "MHFA Ersthelfer Zentralinstitut für Seelische Gesundheit Mannheim", year: 2025}
