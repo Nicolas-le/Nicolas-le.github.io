@@ -32,8 +32,7 @@ theses:
     level: "Bachelor's thesis"
     year: 2025
 presentations:
-  - { title: "Talk title", event: "Conference name", place: "City", year: 2026, type: "Talk" }
-  - { title: "Poster title", event: "Workshop name", place: "City", year: 2025, type: "Poster" }
+  - { title: "Placeholder", event: "Conference name", place: "City", year: 2026, type: "Talk" }
 skills: ["Python", "Bash", "R", "Natural language processing", "Computer vision", "Data visualization", "Applied statistics", "ML operationalization", "Data engineering", "IT security and encyption"]
 training:
   - { name: "Mental Health First Responder", provider: "MHFA Ersthelfer Zentralinstitut für Seelische Gesundheit Mannheim", year: 2025}
