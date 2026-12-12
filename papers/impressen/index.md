@@ -1,6 +1,6 @@
 ---
 layout: paper
-title: "Man will ja auch irgendwie impressen”: Erfahrungsbericht einer Mockkonferenz als Prüfungsformat für ein Digital Humanities Forschungsseminar."
+title: "\"Man will ja auch irgendwie impressen”: Erfahrungsbericht einer Mockkonferenz als Prüfungsformat für ein Digital Humanities Forschungsseminar."
 authors: ["Piontkowitz, V.", "Ruth, N."]
 date: 2026-01-01
 venue: "DHd 2026 Nicht nur Text, nicht nur Daten (DHd2026) (DHd2026), Wien, Österreich."

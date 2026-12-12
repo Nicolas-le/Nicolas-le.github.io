@@ -33,10 +33,6 @@ layout: default
   </article>{% endfor %}
 </div></section>
 
-<section><h2>Programming</h2><div>
-  <p>{{ site.skills | join: ", " }}</p>
-</div></section>
-
 <section><h2>Further training</h2><div>
   {% for t in site.training %}<p>{{ t.name }}, {{ t.provider }}, {{ t.year }}</p>{% endfor %}
 </div></section>
