@@ -15,7 +15,7 @@ layout: default
 <section><h2>Research</h2><div>
   {% assign papers = site.pages | where: "layout", "paper" | sort: "date" | reverse %}
   {% for p in papers %}<article><h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
-<p>{{ p.authors | join: ", " }}. {{ p.venue }}, {{ p.date | date: "%Y" }}.{% if p.poster %} Poster available.{% endif %}</p>
+  <p>{{ p.authors | join: ", " }}. {{ p.venue }}, {{ p.date | date: "%Y" }}.{% if p.poster %} Poster available.{% endif %}</p></article>{% endfor %}
 </div></section>
 <section><h2>Teaching</h2><div>
   {% for t in site.teaching %}<article><h3>{{ t.course }}</h3><p>{{ t.role }}, {{ t.term }}. {{ t.about }}</p></article>{% endfor %}
